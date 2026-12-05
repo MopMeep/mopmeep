@@ -1,5 +1,9 @@
 # MopMeep
 
+## Featured Video
+
+[![Watch the video](https://img.youtube.com/vi/FwgMxjhXkKo/maxresdefault.jpg)](https://youtu.be/FwgMxjhXkKo)
+
 ## Wallets (+ QR Codes)
 
 | **BTC** | `bitcoin:bc1qqxg3aw9fr5zug9rqdp49t39983khqh3628pud2` |
